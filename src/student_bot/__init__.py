@@ -12,7 +12,7 @@ from shared import DATA_DIR
 
 # 교수자가 내려받아 채점할 모델의 이름. 제출 전에 이 한 줄을 바꾼다(예: "hf.co/<사용자>/<저장소>").
 # train·chat은 이 값을 쓰지 않고 run마다 정한 이름(wku-run-NN)을 끼우고, compare는 기록만 읽는다. verify와 채점이 이 값을 쓴다.
-MODEL = "wku-base"
+MODEL = "hf.co/syth1230/wku-chatbot"
 OLLAMA_URL = "http://127.0.0.1:11434/api/chat"
 TOP_K = 3
 REQUEST_TIMEOUT = 120  # 첫 모델 준비를 허용한다. 채점기는 문항당 30초를 적용한다.

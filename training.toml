@@ -2,7 +2,7 @@
 # 고친 뒤 uv run check로 값과 마지막 run 이후 바뀐 설정을 확인한다. 한 run에서는 한 가지만 바꾼다.
 
 # 학습 예시 전체를 몇 번 볼지. step 수 = 올림(학습 예시 수 / 4) × epochs
-epochs = 3
+epochs = 5
 
 # 한 step에 가중치를 얼마나 고칠지
 learning_rate = 2e-4
